@@ -1,0 +1,611 @@
+id_venta,fecha,producto,categoria,cantidad,precio_unitario,region,canal
+1,2025-10-10,Short,Indumentaria,1.0,8343.06,Cordoba,Online
+2,2025-05-13,Short,Indumentaria,3.0,8738.5,Cordoba,online
+3,2025-01-19,Short,Indumentaria,7.0,8149.78,Cordoba,online
+4,2025-02-18,Zapatillas,Calzado,2.0,47418.83,CABA,Tienda fisica
+5,2025-12-20,Buzo,Indumentaria,2.0,21447.32,Santa Fe,Tienda fisica
+6,2025-03-23,Short,Indumentaria,4.0,9308.49,CORDOBA,Tienda fisica
+7,2025-03-21,Campera,Indumentaria,2.0,33505.62,CABA,online
+8,2025-10-20,Short,Indumentaria,6.0,9577.08,CORDOBA,Tienda Fisica
+9,2025-04-24,Pantalon,Indumentaria,2.0,16898.45,Mendoza,online
+10,2025-05-06,Remera,Indumentaria,2.0,9041.74,Mendoza,Online
+11,2025-02-15,Medias,Accesorios,1.0,2894.86,Mendoza,Online
+12,2025-12-09,Buzo,Indumentaria,1.0,22455.72,CORDOBA,Tienda Fisica
+13,2025-06-03,Buzo,Indumentaria,4.0,19854.71,Santa Fe,Online
+14,2025-03-12,Gorra,Accesorios,7.0,6572.74,CABA,Tienda Fisica
+15,2025-03-06,Pantalon,Indumentaria,1.0,16054.19,Santa Fe,online
+16,2025-10-15,Buzo,Indumentaria,,,,Online
+17,2025-11-27,Short,Indumentaria,1.0,8182.24,CORDOBA,Tienda fisica
+18,2025-04-20,Short,Indumentaria,4.0,8475.64,Cordoba,online
+19,2025-08-30,Zapatillas,Calzado,2.0,49824.94,CABA,online
+20,2025-01-09,Medias,Accesorios,4.0,3347.5,Cordoba,online
+21,2025-07-31,Short,Indumentaria,2.0,10280.48,CABA,Tienda Fisica
+22,2025-08-12,Medias,Accesorios,9.0,2796.87,caba,Online
+23,2025-09-08,Medias,Accesorios,1.0,3084.07,CABA,Online
+24,2025-07-19,Gorra,Accesorios,2.0,6121.71,Mendoza,Tienda Fisica
+25,2025-01-10,Buzo,Indumentaria,1.0,22983.48,Mendoza,Online
+26,2025-11-10,Gorra,Accesorios,5.0,6796.14,CORDOBA,Online
+27,2025-10-12,Campera,Indumentaria,5.0,29632.88,CABA,online
+28,2025-06-20,Medias,Accesorios,2.0,3422.24,caba,Tienda fisica
+29,2025-12-05,Medias,Accesorios,3.0,2724.89,Santa Fe,online
+30,2025-08-30,Medias,Accesorios,1.0,3275.68,CABA,Tienda Fisica
+31,2025-08-24,Remera,Indumentaria,2.0,7268.78,caba,Online
+32,2025-02-28,Zapatillas,Calzado,1.0,47056.58,CABA,Tienda Fisica
+33,2025-10-11,Gorra,Accesorios,1.0,6314.35,CABA,Online
+34,2025-11-16,Medias,Accesorios,3.0,2710.91,Santa Fe,Online
+35,2025-02-05,Zapatillas,Calzado,6.0,44179.12,caba,Tienda Fisica
+36,2025-09-22,Short,Indumentaria,4.0,8633.81,Mendoza,Online
+37,2025-03-13,Short,Indumentaria,3.0,8184.03,Mendoza,Tienda Fisica
+38,2025-01-15,Medias,Accesorios,2.0,3386.13,Mendoza,online
+39,2025-09-16,Pantalon,Indumentaria,3.0,14240.51,CORDOBA,Tienda Fisica
+40,2025-11-10,Zapatillas,Calzado,6.0,45389.2,Santa Fe,Tienda fisica
+41,2025-05-30,Short,Indumentaria,4.0,9319.28,CABA,Tienda Fisica
+42,2025-01-04,Zapatillas,Calzado,5.0,48627.59,CABA,Online
+43,2025-01-17,Pantalon,Indumentaria,2.0,15035.3,CORDOBA,Tienda fisica
+44,2025-05-23,Pantalon,Indumentaria,4.0,15509.35,caba,Tienda Fisica
+45,2025-07-23,Pantalon,Indumentaria,1.0,16095.61,CORDOBA,Online
+46,2025-04-25,Medias,Accesorios,2.0,3099.32,CABA,online
+47,2025-08-12,Zapatillas,Calzado,3.0,40636.36,caba,Tienda fisica
+48,2025-06-18,Buzo,Indumentaria,3.0,22871.97,Santa Fe,Online
+49,2025-12-05,Short,Indumentaria,2.0,10295.12,Mendoza,Tienda fisica
+50,2025-03-15,Remera,Indumentaria,4.0,7425.16,caba,Tienda fisica
+51,2025-10-16,Pantalon,Indumentaria,5.0,17067.86,CABA,Online
+52,2025-03-21,Medias,Accesorios,3.0,2753.37,Santa Fe,Tienda Fisica
+53,2025-01-02,Gorra,Accesorios,4.0,5830.56,Santa Fe,online
+54,2025-11-28,Remera,Indumentaria,3.0,8662.99,Cordoba,online
+55,2025-12-23,Medias,Accesorios,4.0,3085.39,Mendoza,Tienda fisica
+56,2025-05-29,Buzo,Indumentaria,4.0,20070.65,CABA,Tienda fisica
+57,2025-08-01,Short,Indumentaria,1.0,9913.95,CORDOBA,Tienda Fisica
+58,2025-08-15,Medias,Accesorios,2.0,3367.9,caba,Tienda fisica
+59,2025-08-13,Buzo,Indumentaria,1.0,22865.39,Cordoba,Tienda Fisica
+60,2025-03-01,Short,Indumentaria,1.0,9295.13,CABA,Tienda Fisica
+61,2025-11-22,Zapatillas,Calzado,1.0,50307.57,Cordoba,online
+62,2025-03-22,Gorra,Accesorios,1.0,6857.3,CORDOBA,Tienda Fisica
+63,2025-10-08,Buzo,Indumentaria,1.0,18759.51,CABA,online
+64,2025-09-17,Gorra,Accesorios,3.0,6756.24,Santa Fe,Tienda fisica
+65,2025-08-21,Medias,Accesorios,4.0,3167.89,Mendoza,Tienda fisica
+66,2025-01-24,Remera,Indumentaria,3.0,7328.42,Santa Fe,Online
+67,2025-08-01,Short,Indumentaria,5.0,9464.07,Santa Fe,Tienda Fisica
+68,2025-04-30,Pantalon,Indumentaria,2.0,16607.77,CABA,Tienda fisica
+69,2025-10-23,Pantalon,Indumentaria,5.0,16929.04,CORDOBA,Online
+70,2025-10-10,Campera,Indumentaria,4.0,33663.24,CORDOBA,Tienda Fisica
+71,2025-02-17,Remera,Indumentaria,6.0,8790.37,Cordoba,Tienda Fisica
+72,2025-05-21,Buzo,Indumentaria,8.0,22474.08,CABA,Online
+73,2025-12-06,Gorra,Accesorios,4.0,6753.83,CABA,Tienda Fisica
+74,2025-04-11,Gorra,Accesorios,,,,online
+75,2025-09-20,Short,Indumentaria,4.0,8228.37,Cordoba,Tienda fisica
+76,2025-05-01,Pantalon,Indumentaria,2.0,14866.01,CORDOBA,online
+77,2025-08-10,Campera,Indumentaria,6.0,33891.21,caba,Online
+78,2025-05-14,Medias,Accesorios,5.0,3406.1,Cordoba,online
+79,2025-03-02,Medias,Accesorios,1.0,2727.01,Cordoba,Tienda fisica
+80,2025-07-08,Gorra,Accesorios,4.0,6669.68,Cordoba,Online
+81,2025-10-24,Remera,Indumentaria,1.0,7281.46,CORDOBA,Online
+82,2025-05-05,Short,Indumentaria,2.0,8416.93,Mendoza,Tienda fisica
+83,2025-06-08,Pantalon,Indumentaria,4.0,16994.08,Mendoza,Tienda fisica
+84,2025-04-25,Zapatillas,Calzado,5.0,45716.61,CABA,Tienda Fisica
+85,2025-09-29,Pantalon,Indumentaria,,,,Tienda fisica
+86,2025-08-21,Medias,Accesorios,4.0,3167.89,Mendoza,Tienda fisica
+87,2025-02-19,Buzo,Indumentaria,3.0,21475.72,CORDOBA,online
+88,2025-03-17,Buzo,Indumentaria,4.0,19497.83,CORDOBA,Tienda Fisica
+89,2025-08-26,Campera,Indumentaria,11.0,31844.14,CABA,Tienda fisica
+90,2025-10-29,Gorra,Accesorios,1.0,5672.15,caba,online
+91,2025-03-05,Short,Indumentaria,1.0,8273.14,Mendoza,online
+92,2025-06-29,Gorra,Accesorios,6.0,6766.39,CORDOBA,Tienda fisica
+93,2025-05-21,Buzo,Indumentaria,1.0,21699.52,CORDOBA,Online
+94,2025-05-12,Campera,Indumentaria,9.0,31014.62,Mendoza,online
+95,2025-10-22,Gorra,Accesorios,5.0,5777.7,CORDOBA,Tienda fisica
+96,2025-03-07,Buzo,Indumentaria,6.0,18417.5,CABA,online
+97,2025-08-01,Medias,Accesorios,2.0,2906.03,CORDOBA,Tienda fisica
+98,2025-01-15,Short,Indumentaria,1.0,10327.41,Mendoza,online
+99,2025-03-12,Zapatillas,Calzado,3.0,46245.91,caba,Tienda fisica
+100,2025-06-12,Campera,Indumentaria,1.0,32859.3,CORDOBA,Online
+101,2025-11-17,Campera,Indumentaria,7.0,33155.98,CORDOBA,Tienda fisica
+102,2025-09-02,Buzo,Indumentaria,3.0,21053.1,CABA,online
+103,2025-02-16,Remera,Indumentaria,1.0,8949.4,Cordoba,Online
+104,2025-03-26,Remera,Indumentaria,1.0,8392.54,Santa Fe,online
+105,2025-10-25,Campera,Indumentaria,3.0,33553.05,Santa Fe,Online
+106,2025-09-21,Buzo,Indumentaria,3.0,22492.8,Santa Fe,Online
+107,2025-08-19,Remera,Indumentaria,2.0,8078.81,CABA,online
+108,2025-12-18,Pantalon,Indumentaria,2.0,16145.91,Cordoba,online
+109,2025-12-26,Pantalon,Indumentaria,5.0,15791.18,CABA,Tienda Fisica
+110,2025-10-04,Zapatillas,Calzado,2.0,41641.55,CORDOBA,Tienda Fisica
+111,2025-01-25,Short,Indumentaria,7.0,8696.98,Santa Fe,Tienda fisica
+112,2025-08-29,Pantalon,Indumentaria,2.0,16051.87,Santa Fe,online
+113,2025-02-20,Medias,Accesorios,4.0,3204.45,CORDOBA,online
+114,2025-10-04,Remera,Indumentaria,3.0,8287.11,CABA,online
+115,2025-12-22,Buzo,Indumentaria,1.0,20051.98,Cordoba,Tienda Fisica
+116,2025-07-27,Zapatillas,Calzado,3.0,46795.95,CORDOBA,Tienda Fisica
+117,2025-01-25,Pantalon,Indumentaria,2.0,14766.06,CABA,Tienda Fisica
+118,2025-02-01,Medias,Accesorios,3.0,3328.59,Mendoza,online
+119,2025-09-09,Pantalon,Indumentaria,2.0,16511.35,CORDOBA,Tienda fisica
+120,2025-08-22,Pantalon,Indumentaria,1.0,14707.8,Cordoba,Tienda fisica
+121,2025-09-29,Pantalon,Indumentaria,1.0,16265.09,caba,Tienda Fisica
+122,2025-03-25,Campera,Indumentaria,1.0,29268.41,Cordoba,Tienda Fisica
+123,2025-06-08,Medias,Accesorios,4.0,3241.55,Cordoba,Tienda Fisica
+124,2025-08-14,Gorra,Accesorios,4.0,6894.5,CABA,online
+125,2025-11-28,Zapatillas,Calzado,3.0,42379.22,CABA,Tienda fisica
+126,2025-02-16,Remera,Indumentaria,5.0,9122.27,Mendoza,Tienda fisica
+127,2025-08-06,Pantalon,Indumentaria,4.0,13901.9,Cordoba,Tienda Fisica
+128,2025-12-05,Gorra,Accesorios,,,,Tienda Fisica
+129,2025-02-05,Short,Indumentaria,8.0,8644.17,caba,Tienda Fisica
+130,2025-05-28,Remera,Indumentaria,3.0,7909.99,caba,online
+131,2025-11-03,Zapatillas,Calzado,1.0,49790.44,caba,Tienda Fisica
+132,2025-07-09,Campera,Indumentaria,4.0,28844.18,Santa Fe,Tienda Fisica
+133,2025-02-22,Medias,Accesorios,1.0,3411.66,CABA,Tienda fisica
+134,2025-03-31,Remera,Indumentaria,2.0,8870.96,Mendoza,Tienda Fisica
+135,2025-07-11,Gorra,Accesorios,2.0,5435.46,Cordoba,Tienda fisica
+136,2025-12-28,Campera,Indumentaria,3.0,34033.4,Mendoza,Tienda fisica
+137,2025-06-29,Medias,Accesorios,3.0,3288.76,CORDOBA,Tienda Fisica
+138,2025-12-20,Gorra,Accesorios,5.0,5620.95,CABA,online
+139,2025-08-14,Campera,Indumentaria,4.0,32244.23,Mendoza,Tienda fisica
+140,2025-09-03,Medias,Accesorios,1.0,3329.5,Santa Fe,online
+141,2025-05-26,Medias,Accesorios,5.0,3262.96,Cordoba,Tienda fisica
+142,2025-08-01,Remera,Indumentaria,,,,Tienda fisica
+143,2025-03-08,Buzo,Indumentaria,2.0,20048.14,Santa Fe,Online
+144,2025-05-04,Remera,Indumentaria,6.0,8951.77,Cordoba,Online
+145,2025-02-09,Short,Indumentaria,2.0,8443.93,CORDOBA,online
+146,2025-06-20,Zapatillas,Calzado,2.0,45992.71,Cordoba,Online
+147,2025-05-08,Pantalon,Indumentaria,2.0,15245.99,Cordoba,Tienda Fisica
+148,2025-05-03,Campera,Indumentaria,3.0,30787.91,Cordoba,Tienda fisica
+149,2025-05-30,Short,Indumentaria,,,,online
+150,2025-05-21,Campera,Indumentaria,6.0,35747.74,CABA,Online
+151,2025-09-23,Pantalon,Indumentaria,1.0,13723.22,Cordoba,online
+152,2025-12-11,Remera,Indumentaria,4.0,8934.14,CORDOBA,Online
+153,2025-11-18,Campera,Indumentaria,3.0,35117.59,CABA,Online
+154,2025-05-20,Buzo,Indumentaria,4.0,19576.45,caba,Tienda fisica
+155,2025-08-25,Buzo,Indumentaria,6.0,22842.44,caba,Online
+156,2025-10-06,Buzo,Indumentaria,2.0,20798.78,Mendoza,online
+157,2025-12-16,Pantalon,Indumentaria,6.0,13766.0,Santa Fe,online
+158,2025-08-16,Medias,Accesorios,1.0,3377.17,CABA,Tienda Fisica
+159,2025-10-09,Buzo,Indumentaria,3.0,19109.86,Santa Fe,online
+160,2025-12-02,Campera,Indumentaria,4.0,29093.47,CORDOBA,Online
+161,2025-12-06,Buzo,Indumentaria,2.0,22357.68,CORDOBA,Tienda Fisica
+162,2025-01-15,Gorra,Accesorios,4.0,5998.97,Cordoba,online
+163,2025-02-17,Buzo,Indumentaria,3.0,18405.23,Cordoba,Online
+164,2025-08-25,Gorra,Accesorios,2.0,6183.36,Cordoba,Online
+165,2025-12-19,Gorra,Accesorios,2.0,6131.44,CORDOBA,Online
+166,2025-11-29,Zapatillas,Calzado,4.0,44267.69,CABA,Online
+167,2025-05-02,Pantalon,Indumentaria,2.0,17010.8,Mendoza,online
+168,2025-12-17,Campera,Indumentaria,4.0,30416.13,Mendoza,Tienda fisica
+169,2025-12-23,Pantalon,Indumentaria,3.0,15397.08,Santa Fe,Online
+170,2025-05-21,Gorra,Accesorios,3.0,6561.98,caba,Online
+171,2025-05-30,Campera,Indumentaria,4.0,32900.02,Mendoza,Online
+172,2025-01-27,Campera,Indumentaria,3.0,33233.42,Santa Fe,Tienda fisica
+173,2025-11-07,Campera,Indumentaria,4.0,32614.75,caba,Tienda Fisica
+174,2025-12-03,Campera,Indumentaria,5.0,31394.67,Mendoza,Tienda Fisica
+175,2025-04-09,Campera,Indumentaria,4.0,32473.09,Mendoza,Tienda fisica
+176,2025-10-02,Gorra,Accesorios,3.0,5645.29,CABA,Tienda fisica
+177,2025-05-17,Short,Indumentaria,5.0,8922.78,Santa Fe,online
+178,2025-07-30,Pantalon,Indumentaria,3.0,13821.22,Santa Fe,Tienda fisica
+179,2025-10-09,Remera,Indumentaria,4.0,8144.56,Cordoba,Tienda fisica
+180,2025-06-09,Medias,Accesorios,5.0,3397.95,CORDOBA,online
+181,2025-02-16,Short,Indumentaria,1.0,8140.22,Mendoza,online
+182,2025-08-25,Short,Indumentaria,1.0,8154.43,Santa Fe,Tienda fisica
+183,2025-08-05,Medias,Accesorios,4.0,3222.76,Mendoza,Tienda fisica
+184,2025-06-14,Gorra,Accesorios,3.0,6364.32,CABA,Online
+185,2025-09-02,Campera,Indumentaria,2.0,34779.56,Santa Fe,Tienda Fisica
+186,2025-02-10,Remera,Indumentaria,4.0,7899.01,CABA,online
+187,2025-06-09,Campera,Indumentaria,8.0,32067.63,caba,Online
+188,2025-11-13,Medias,Accesorios,5.0,3318.79,Cordoba,Tienda fisica
+189,2025-03-15,Short,Indumentaria,2.0,8751.94,Santa Fe,Tienda Fisica
+190,2025-10-21,Remera,Indumentaria,1.0,8789.03,CORDOBA,Online
+191,2025-06-23,Medias,Accesorios,5.0,2852.42,caba,online
+192,2025-03-13,Zapatillas,Calzado,2.0,40561.94,Cordoba,Tienda fisica
+193,2025-10-01,Campera,Indumentaria,3.0,29308.47,CORDOBA,Tienda Fisica
+194,2025-02-04,Short,Indumentaria,1.0,10252.13,Mendoza,Tienda fisica
+195,2025-08-29,Gorra,Accesorios,4.0,5943.35,Cordoba,online
+196,2025-03-08,Medias,Accesorios,2.0,2807.24,CORDOBA,online
+197,2025-01-23,Short,Indumentaria,7.0,8431.77,Mendoza,online
+198,2025-03-30,Zapatillas,Calzado,1.0,50644.82,caba,Tienda Fisica
+199,2025-03-30,Medias,Accesorios,5.0,2807.16,Mendoza,online
+200,2025-12-10,Campera,Indumentaria,1.0,34765.87,CORDOBA,Online
+201,2025-05-06,Medias,Accesorios,4.0,3253.13,CABA,online
+202,2025-04-20,Short,Indumentaria,5.0,10015.06,caba,Tienda Fisica
+203,2025-10-23,Gorra,Accesorios,6.0,6119.81,CABA,Tienda Fisica
+204,2025-11-01,Pantalon,Indumentaria,3.0,13979.5,CABA,Tienda fisica
+205,2025-06-04,Zapatillas,Calzado,5.0,43907.97,Cordoba,Tienda Fisica
+206,2025-04-10,Pantalon,Indumentaria,5.0,14923.85,Santa Fe,Tienda Fisica
+207,2025-10-18,Gorra,Accesorios,3.0,5957.61,CORDOBA,Tienda Fisica
+208,2025-02-03,Pantalon,Indumentaria,3.0,14013.32,Mendoza,Tienda fisica
+209,2025-12-20,Zapatillas,Calzado,1.0,43606.91,CORDOBA,Tienda fisica
+210,2025-07-15,Buzo,Indumentaria,4.0,19424.2,caba,Tienda fisica
+211,2025-04-08,Campera,Indumentaria,,,,Tienda Fisica
+212,2025-09-25,Zapatillas,Calzado,2.0,48589.27,Mendoza,Tienda fisica
+213,2025-03-31,Buzo,Indumentaria,1.0,22918.39,Cordoba,Tienda fisica
+214,2025-03-07,Pantalon,Indumentaria,3.0,15235.03,CABA,Tienda fisica
+215,2025-09-21,Buzo,Indumentaria,3.0,22492.8,Santa Fe,Online
+216,2025-02-10,Buzo,Indumentaria,2.0,18874.41,Mendoza,Tienda Fisica
+217,2025-03-06,Remera,Indumentaria,2.0,7882.5,CORDOBA,Tienda fisica
+218,2025-02-01,Zapatillas,Calzado,3.0,49625.14,CORDOBA,Online
+219,2025-09-20,Medias,Accesorios,4.0,2846.83,caba,Online
+220,2025-09-01,Gorra,Accesorios,3.0,6506.8,CABA,online
+221,2025-08-21,Gorra,Accesorios,3.0,6603.3,CORDOBA,online
+222,2025-05-27,Short,Indumentaria,6.0,8235.79,Cordoba,online
+223,2025-12-07,Campera,Indumentaria,2.0,31441.72,CORDOBA,Online
+224,2025-01-26,Pantalon,Indumentaria,1.0,15395.46,Santa Fe,Tienda fisica
+225,2025-12-12,Remera,Indumentaria,4.0,8005.96,CABA,online
+226,2025-12-14,Campera,Indumentaria,3.0,34745.55,Mendoza,online
+227,2025-09-05,Buzo,Indumentaria,7.0,22185.07,Mendoza,Tienda Fisica
+228,2025-05-20,Zapatillas,Calzado,1.0,42598.88,Santa Fe,online
+229,2025-09-12,Campera,Indumentaria,4.0,31619.0,CORDOBA,Tienda fisica
+230,2025-03-03,Medias,Accesorios,2.0,3446.15,CABA,Tienda fisica
+231,2025-02-04,Medias,Accesorios,6.0,3038.43,caba,Online
+232,2025-05-04,Medias,Accesorios,3.0,2863.42,Mendoza,Online
+233,2025-06-26,Buzo,Indumentaria,3.0,19801.17,Cordoba,online
+234,2025-04-21,Zapatillas,Calzado,3.0,42234.13,caba,online
+235,2025-10-23,Buzo,Indumentaria,5.0,18567.79,Cordoba,online
+236,2025-10-16,Short,Indumentaria,3.0,8599.67,CABA,Tienda fisica
+237,2025-04-27,Gorra,Accesorios,5.0,6702.93,CORDOBA,Online
+238,2025-01-15,Medias,Accesorios,7.0,2719.78,CABA,online
+239,2025-03-09,Short,Indumentaria,3.0,8120.34,caba,Tienda fisica
+240,2025-03-12,Zapatillas,Calzado,3.0,41190.18,Santa Fe,online
+241,2025-07-05,Medias,Accesorios,1.0,3051.58,Mendoza,Online
+242,2025-07-22,Pantalon,Indumentaria,5.0,15554.85,Santa Fe,online
+243,2025-08-13,Gorra,Accesorios,3.0,6716.19,CORDOBA,Tienda fisica
+244,2025-10-15,Zapatillas,Calzado,6.0,50541.29,caba,online
+245,2025-03-12,Pantalon,Indumentaria,1.0,16862.87,Cordoba,Tienda Fisica
+246,2025-02-04,Zapatillas,Calzado,1.0,47761.56,CABA,online
+247,2025-11-25,Zapatillas,Calzado,4.0,47826.37,CORDOBA,Online
+248,2025-04-30,Buzo,Indumentaria,1.0,19504.82,Mendoza,Online
+249,2025-07-28,Zapatillas,Calzado,2.0,50603.11,Mendoza,Tienda Fisica
+250,2025-04-26,Zapatillas,Calzado,6.0,44636.8,CABA,online
+251,2025-02-12,Gorra,Accesorios,5.0,6315.34,Cordoba,online
+252,2025-01-02,Campera,Indumentaria,4.0,29532.66,Mendoza,Tienda fisica
+253,2025-06-23,Gorra,Accesorios,5.0,6335.38,Santa Fe,Online
+254,2025-08-05,Remera,Indumentaria,2.0,7995.67,Santa Fe,Online
+255,2025-05-25,Gorra,Accesorios,2.0,6825.09,caba,Tienda Fisica
+256,2025-08-15,Short,Indumentaria,3.0,8532.65,Mendoza,Tienda Fisica
+257,2025-10-09,Pantalon,Indumentaria,2.0,13671.18,caba,online
+258,2025-08-11,Campera,Indumentaria,1.0,31481.58,Cordoba,online
+259,2025-10-31,Campera,Indumentaria,4.0,36019.63,caba,Tienda Fisica
+260,2025-12-24,Gorra,Accesorios,4.0,5803.02,Cordoba,Tienda fisica
+261,2025-05-14,Remera,Indumentaria,1.0,9115.58,Mendoza,Tienda Fisica
+262,2025-08-31,Medias,Accesorios,4.0,3362.6,caba,Tienda fisica
+263,2025-01-21,Medias,Accesorios,4.0,3069.47,Santa Fe,Tienda Fisica
+264,2025-12-08,Gorra,Accesorios,1.0,5889.69,CABA,Tienda fisica
+265,2025-08-01,Pantalon,Indumentaria,2.0,17135.51,Mendoza,online
+266,2025-07-26,Remera,Indumentaria,8.0,7951.17,CORDOBA,online
+267,2025-09-18,Medias,Accesorios,2.0,3158.09,Cordoba,Online
+268,2025-08-15,Campera,Indumentaria,3.0,29472.85,caba,Tienda fisica
+269,2025-02-11,Pantalon,Indumentaria,4.0,15050.81,Santa Fe,Tienda Fisica
+270,2025-12-14,Gorra,Accesorios,1.0,5438.72,CORDOBA,Tienda fisica
+271,2025-08-01,Short,Indumentaria,3.0,9604.45,CABA,Tienda Fisica
+272,2025-05-24,Buzo,Indumentaria,8.0,18698.26,CABA,online
+273,2025-07-18,Campera,Indumentaria,1.0,29776.88,Mendoza,online
+274,2025-12-02,Zapatillas,Calzado,,,,Tienda fisica
+275,2025-08-04,Remera,Indumentaria,6.0,9169.68,Mendoza,Online
+276,2025-02-05,Remera,Indumentaria,2.0,8722.02,Mendoza,Online
+277,2025-05-14,Remera,Indumentaria,1.0,7481.61,CORDOBA,online
+278,2025-01-26,Short,Indumentaria,4.0,8948.89,caba,Tienda Fisica
+279,2025-09-12,Remera,Indumentaria,6.0,8545.93,CORDOBA,online
+280,2025-06-14,Short,Indumentaria,3.0,10208.76,Cordoba,Tienda Fisica
+281,2025-06-10,Pantalon,Indumentaria,2.0,16263.28,Mendoza,online
+282,2025-11-29,Pantalon,Indumentaria,3.0,15989.21,Santa Fe,Tienda Fisica
+283,2025-12-13,Gorra,Accesorios,1.0,5925.94,caba,Tienda Fisica
+284,2025-03-23,Gorra,Accesorios,2.0,6230.78,CORDOBA,Online
+285,2025-09-28,Short,Indumentaria,2.0,9998.21,CORDOBA,online
+286,2025-12-20,Campera,Indumentaria,2.0,32376.44,Mendoza,online
+287,2025-01-26,Zapatillas,Calzado,1.0,44550.57,CORDOBA,Tienda Fisica
+288,2025-08-14,Buzo,Indumentaria,4.0,18709.86,Mendoza,online
+289,2025-03-30,Zapatillas,Calzado,4.0,49714.9,caba,Online
+290,2025-02-17,Remera,Indumentaria,2.0,7566.81,Cordoba,Tienda Fisica
+291,2025-05-27,Medias,Accesorios,5.0,2791.04,CABA,Online
+292,2025-09-17,Pantalon,Indumentaria,2.0,15674.94,caba,Online
+293,2025-05-14,Gorra,Accesorios,2.0,6764.44,CORDOBA,Tienda fisica
+294,2025-07-21,Remera,Indumentaria,3.0,9059.06,caba,Online
+295,2025-01-10,Zapatillas,Calzado,1.0,41320.15,Mendoza,online
+296,2025-08-25,Campera,Indumentaria,4.0,35897.7,Mendoza,online
+297,2025-01-09,Short,Indumentaria,2.0,9844.94,CABA,online
+298,2025-11-23,Short,Indumentaria,2.0,9680.55,Santa Fe,Tienda fisica
+299,2025-09-26,Short,Indumentaria,5.0,9326.31,caba,Tienda Fisica
+300,2025-01-07,Pantalon,Indumentaria,3.0,16630.99,caba,online
+301,2025-06-08,Medias,Accesorios,3.0,3300.05,CORDOBA,Tienda fisica
+302,2025-04-22,Remera,Indumentaria,1.0,8161.78,caba,Online
+303,2025-05-08,Pantalon,Indumentaria,2.0,14420.06,CABA,Tienda fisica
+304,2025-07-19,Buzo,Indumentaria,8.0,19618.4,caba,Online
+305,2025-03-01,Gorra,Accesorios,4.0,5416.26,CABA,Tienda Fisica
+306,2025-03-13,Remera,Indumentaria,2.0,7660.83,caba,online
+307,2025-01-15,Remera,Indumentaria,1.0,8044.07,CABA,Online
+308,2025-04-15,Medias,Accesorios,4.0,2946.5,CORDOBA,online
+309,2025-03-14,Pantalon,Indumentaria,2.0,14636.73,CORDOBA,Online
+310,2025-01-12,Gorra,Accesorios,3.0,6043.05,Mendoza,online
+311,2025-10-11,Short,Indumentaria,4.0,8157.12,caba,online
+312,2025-01-20,Buzo,Indumentaria,6.0,22505.79,Mendoza,Tienda Fisica
+313,2025-12-06,Medias,Accesorios,4.0,3211.96,Mendoza,Tienda fisica
+314,2025-05-16,Zapatillas,Calzado,4.0,41633.75,Mendoza,Tienda Fisica
+315,2025-05-23,Medias,Accesorios,1.0,3155.66,Cordoba,Tienda Fisica
+316,2025-01-27,Gorra,Accesorios,4.0,6603.96,CORDOBA,Tienda fisica
+317,2025-02-16,Campera,Indumentaria,4.0,29045.22,Santa Fe,online
+318,2025-02-16,Medias,Accesorios,4.0,3353.06,Mendoza,Online
+319,2025-05-07,Remera,Indumentaria,3.0,8987.79,Cordoba,Online
+320,2025-01-27,Buzo,Indumentaria,3.0,18197.3,caba,Tienda Fisica
+321,2025-09-03,Short,Indumentaria,3.0,8141.38,Mendoza,online
+322,2025-01-08,Campera,Indumentaria,,,,online
+323,2025-07-10,Medias,Accesorios,2.0,2823.61,Santa Fe,Tienda fisica
+324,2025-03-05,Gorra,Accesorios,5.0,5660.64,Santa Fe,Tienda fisica
+325,2025-09-21,Pantalon,Indumentaria,5.0,16981.19,Cordoba,online
+326,2025-06-07,Medias,Accesorios,2.0,3218.2,Cordoba,Online
+327,2025-05-17,Campera,Indumentaria,11.0,35431.32,Cordoba,Online
+328,2025-08-18,Zapatillas,Calzado,1.0,44621.57,caba,online
+329,2025-08-23,Gorra,Accesorios,1.0,5541.66,Santa Fe,Online
+330,2025-11-29,Buzo,Indumentaria,3.0,20161.67,CABA,online
+331,2025-10-29,Remera,Indumentaria,3.0,8984.09,caba,Tienda Fisica
+332,2025-01-08,Campera,Indumentaria,2.0,29385.57,Santa Fe,Tienda Fisica
+333,2025-02-05,Campera,Indumentaria,2.0,31796.9,caba,Online
+334,2025-04-01,Pantalon,Indumentaria,6.0,15444.03,CORDOBA,Tienda fisica
+335,2025-11-15,Medias,Accesorios,5.0,3222.02,Mendoza,Tienda fisica
+336,2025-01-24,Campera,Indumentaria,6.0,29695.36,CABA,online
+337,2025-02-10,Buzo,Indumentaria,3.0,20600.34,caba,online
+338,2025-06-23,Buzo,Indumentaria,4.0,20529.26,CORDOBA,Online
+339,2025-06-22,Medias,Accesorios,4.0,3312.45,Mendoza,online
+340,2025-12-10,Pantalon,Indumentaria,5.0,16518.4,CORDOBA,Tienda fisica
+341,2025-11-12,Campera,Indumentaria,4.0,29406.91,caba,online
+342,2025-12-11,Medias,Accesorios,4.0,3280.1,CORDOBA,online
+343,2025-03-27,Short,Indumentaria,4.0,8381.67,CORDOBA,online
+344,2025-03-18,Campera,Indumentaria,3.0,30130.27,caba,online
+345,2025-06-17,Campera,Indumentaria,1.0,36649.42,caba,Tienda fisica
+346,2025-08-05,Gorra,Accesorios,4.0,5933.96,CORDOBA,Tienda fisica
+347,2025-09-18,Buzo,Indumentaria,3.0,18744.44,Santa Fe,Online
+348,2025-10-11,Medias,Accesorios,2.0,2760.45,CABA,Online
+349,2025-06-20,Buzo,Indumentaria,6.0,22749.81,Santa Fe,Online
+350,2025-02-22,Zapatillas,Calzado,6.0,49959.81,Cordoba,online
+351,2025-01-30,Campera,Indumentaria,2.0,31988.04,caba,Online
+352,2025-12-08,Zapatillas,Calzado,1.0,45772.43,CABA,online
+353,2025-01-30,Medias,Accesorios,3.0,3068.71,CABA,Tienda fisica
+354,2025-01-17,Zapatillas,Calzado,4.0,40785.97,Santa Fe,Tienda fisica
+355,2025-10-03,Pantalon,Indumentaria,1.0,16554.26,Cordoba,online
+356,2025-12-28,Remera,Indumentaria,5.0,8977.32,Cordoba,Tienda Fisica
+357,2025-01-22,Zapatillas,Calzado,6.0,50421.69,Santa Fe,online
+358,2025-05-22,Pantalon,Indumentaria,1.0,16288.16,Mendoza,online
+359,2025-11-30,Gorra,Accesorios,3.0,5584.5,Cordoba,Tienda fisica
+360,2025-09-16,Short,Indumentaria,5.0,9524.59,caba,Tienda fisica
+361,2025-09-11,Buzo,Indumentaria,2.0,19852.36,Mendoza,Tienda Fisica
+362,2025-01-15,Pantalon,Indumentaria,1.0,16832.81,CORDOBA,Tienda Fisica
+363,2025-03-06,Remera,Indumentaria,,,,Tienda Fisica
+364,2025-09-28,Gorra,Accesorios,6.0,5642.44,caba,Tienda fisica
+365,2025-10-15,Remera,Indumentaria,3.0,8423.71,Cordoba,Tienda fisica
+366,2025-03-30,Short,Indumentaria,2.0,8965.15,CORDOBA,Tienda fisica
+367,2025-07-19,Remera,Indumentaria,4.0,9109.73,Santa Fe,Tienda fisica
+368,2025-12-09,Buzo,Indumentaria,4.0,18328.47,CABA,Tienda Fisica
+369,2025-12-29,Remera,Indumentaria,6.0,8953.31,Mendoza,Online
+370,2025-07-03,Gorra,Accesorios,3.0,6082.83,Santa Fe,Tienda fisica
+371,2025-03-18,Zapatillas,Calzado,1.0,43034.82,caba,Tienda fisica
+372,2025-12-28,Gorra,Accesorios,7.0,5731.81,Santa Fe,Tienda fisica
+373,2025-04-26,Gorra,Accesorios,1.0,6166.69,Santa Fe,online
+374,2025-11-26,Pantalon,Indumentaria,,,,Tienda Fisica
+375,2025-03-23,Remera,Indumentaria,3.0,8384.83,CORDOBA,Tienda fisica
+376,2025-09-23,Medias,Accesorios,2.0,3014.21,Santa Fe,Online
+377,2025-12-02,Buzo,Indumentaria,2.0,22759.06,CABA,Tienda fisica
+378,2025-03-04,Zapatillas,Calzado,,,,Online
+379,2025-11-20,Remera,Indumentaria,,,,Tienda Fisica
+380,2025-10-14,Gorra,Accesorios,2.0,6541.49,Mendoza,online
+381,2025-07-23,Remera,Indumentaria,1.0,7958.19,Mendoza,Tienda Fisica
+382,2025-01-26,Remera,Indumentaria,5.0,7718.67,Santa Fe,Tienda fisica
+383,2025-10-26,Short,Indumentaria,1.0,10319.99,Cordoba,Tienda Fisica
+384,2025-11-23,Buzo,Indumentaria,3.0,18367.48,Santa Fe,Online
+385,2025-04-12,Zapatillas,Calzado,2.0,49493.37,Cordoba,Online
+386,2025-06-28,Campera,Indumentaria,1.0,34373.9,CABA,Tienda Fisica
+387,2025-08-23,Campera,Indumentaria,1.0,34961.27,CORDOBA,online
+388,2025-02-16,Pantalon,Indumentaria,3.0,14965.9,CABA,Online
+389,2025-09-19,Pantalon,Indumentaria,4.0,14110.12,Mendoza,Online
+390,2025-05-10,Buzo,Indumentaria,4.0,21738.05,CABA,Tienda fisica
+391,2025-05-07,Remera,Indumentaria,7.0,8710.08,CORDOBA,Tienda fisica
+392,2025-04-30,Zapatillas,Calzado,6.0,46625.5,Santa Fe,Tienda Fisica
+393,2025-01-23,Campera,Indumentaria,3.0,31334.09,Santa Fe,online
+394,2025-02-05,Medias,Accesorios,5.0,3132.22,caba,online
+395,2025-06-21,Pantalon,Indumentaria,3.0,15731.74,Santa Fe,Tienda fisica
+396,2025-02-23,Medias,Accesorios,1.0,2750.71,caba,Tienda Fisica
+397,2025-04-12,Gorra,Accesorios,2.0,5556.85,Mendoza,Tienda fisica
+398,2025-03-04,Gorra,Accesorios,1.0,5770.24,caba,Tienda fisica
+399,2025-10-13,Buzo,Indumentaria,3.0,18125.97,caba,Tienda Fisica
+400,2025-10-11,Medias,Accesorios,5.0,3100.04,Santa Fe,Online
+401,2025-03-31,Gorra,Accesorios,3.0,6073.04,CABA,Online
+402,2025-04-26,Campera,Indumentaria,3.0,30700.35,CORDOBA,Tienda fisica
+403,2025-04-23,Short,Indumentaria,1.0,8857.36,Santa Fe,Tienda fisica
+404,2025-08-27,Short,Indumentaria,4.0,8718.15,CORDOBA,online
+405,2025-11-05,Short,Indumentaria,7.0,10141.19,CORDOBA,Tienda fisica
+406,2025-10-19,Gorra,Accesorios,1.0,5793.4,caba,Online
+407,2025-12-04,Campera,Indumentaria,3.0,31512.24,Mendoza,Tienda Fisica
+408,2025-05-31,Remera,Indumentaria,2.0,8807.21,Cordoba,Online
+409,2025-11-09,Campera,Indumentaria,1.0,31198.4,CORDOBA,Tienda fisica
+410,2025-09-13,Short,Indumentaria,3.0,10250.82,Santa Fe,Tienda fisica
+411,2025-11-18,Medias,Accesorios,2.0,2753.44,Santa Fe,Tienda Fisica
+412,2025-03-02,Short,Indumentaria,2.0,10015.22,CORDOBA,Tienda Fisica
+413,2025-08-14,Pantalon,Indumentaria,4.0,14526.1,CABA,Tienda fisica
+414,2025-11-02,Buzo,Indumentaria,3.0,20836.56,caba,online
+415,2025-08-27,Short,Indumentaria,1.0,8850.37,Mendoza,online
+416,2025-03-15,Campera,Indumentaria,2.0,35408.54,caba,Tienda fisica
+417,2025-04-08,Medias,Accesorios,2.0,3267.16,Cordoba,Tienda fisica
+418,2025-07-04,Remera,Indumentaria,1.0,7638.14,caba,online
+419,2025-08-15,Pantalon,Indumentaria,1.0,13794.67,Santa Fe,online
+420,2025-12-15,Campera,Indumentaria,4.0,36574.26,Mendoza,Online
+421,2025-03-18,Short,Indumentaria,5.0,9854.65,Mendoza,Tienda fisica
+422,2025-11-13,Remera,Indumentaria,3.0,7262.27,CABA,Tienda Fisica
+423,2025-06-27,Remera,Indumentaria,1.0,8944.25,caba,Tienda fisica
+424,2025-06-17,Buzo,Indumentaria,1.0,22072.87,Cordoba,Tienda fisica
+425,2025-04-15,Remera,Indumentaria,2.0,7647.64,Santa Fe,Tienda Fisica
+426,2025-06-16,Remera,Indumentaria,3.0,8032.31,Cordoba,Tienda fisica
+427,2025-05-28,Remera,Indumentaria,5.0,9019.89,CORDOBA,Online
+428,2025-11-14,Buzo,Indumentaria,1.0,18587.63,CORDOBA,Tienda Fisica
+429,2025-05-06,Remera,Indumentaria,2.0,9041.74,Mendoza,Online
+430,2025-12-06,Gorra,Accesorios,3.0,6886.75,Mendoza,Online
+431,2025-05-09,Short,Indumentaria,4.0,9212.45,CABA,Online
+432,2025-09-06,Medias,Accesorios,5.0,3164.69,Cordoba,Tienda Fisica
+433,2025-04-02,Medias,Accesorios,3.0,3114.04,Santa Fe,Online
+434,2025-02-27,Remera,Indumentaria,2.0,8612.48,CABA,Tienda Fisica
+435,2025-02-09,Short,Indumentaria,2.0,8443.93,CORDOBA,online
+436,2025-05-15,Remera,Indumentaria,4.0,8656.43,caba,Tienda Fisica
+437,2025-04-03,Gorra,Accesorios,2.0,5750.41,caba,Tienda fisica
+438,2025-11-14,Remera,Indumentaria,1.0,8371.55,CABA,Tienda fisica
+439,2025-02-02,Pantalon,Indumentaria,3.0,15779.64,Mendoza,Tienda fisica
+440,2025-06-18,Campera,Indumentaria,3.0,35832.95,Mendoza,Tienda fisica
+441,2025-07-23,Medias,Accesorios,5.0,2879.63,Santa Fe,online
+442,2025-08-15,Medias,Accesorios,,,,online
+443,2025-04-30,Short,Indumentaria,8.0,9022.29,caba,Tienda Fisica
+444,2025-08-16,Zapatillas,Calzado,2.0,42981.88,caba,online
+445,2025-07-06,Zapatillas,Calzado,2.0,48995.29,Mendoza,Online
+446,2025-09-17,Medias,Accesorios,2.0,2773.8,CABA,online
+447,2025-05-28,Pantalon,Indumentaria,4.0,16725.52,Cordoba,online
+448,2025-10-23,Medias,Accesorios,6.0,3391.41,Cordoba,Online
+449,2025-01-24,Gorra,Accesorios,4.0,5867.72,Cordoba,Tienda fisica
+450,2025-06-02,Short,Indumentaria,5.0,8583.62,caba,Tienda fisica
+451,2025-06-15,Buzo,Indumentaria,1.0,22350.49,caba,online
+452,2025-07-29,Gorra,Accesorios,6.0,6581.32,Cordoba,Tienda Fisica
+453,2025-10-10,Short,Indumentaria,4.0,10081.96,Cordoba,Tienda fisica
+454,2025-12-15,Pantalon,Indumentaria,7.0,14106.27,Cordoba,Tienda fisica
+455,2025-08-29,Buzo,Indumentaria,3.0,18326.02,CABA,Tienda fisica
+456,2025-01-25,Medias,Accesorios,5.0,3053.38,CORDOBA,online
+457,2025-05-16,Short,Indumentaria,1.0,9015.99,CORDOBA,Tienda Fisica
+458,2025-09-23,Short,Indumentaria,7.0,8348.57,CORDOBA,Tienda fisica
+459,2025-04-02,Remera,Indumentaria,2.0,9139.76,CORDOBA,online
+460,2025-07-29,Buzo,Indumentaria,1.0,21085.33,caba,Online
+461,2025-06-20,Remera,Indumentaria,3.0,9154.35,Cordoba,Tienda Fisica
+462,2025-01-31,Buzo,Indumentaria,4.0,18782.19,Cordoba,Tienda fisica
+463,2025-02-15,Short,Indumentaria,5.0,8619.01,Santa Fe,online
+464,2025-09-23,Short,Indumentaria,3.0,9970.59,Mendoza,Online
+465,2025-03-25,Zapatillas,Calzado,5.0,50271.74,Cordoba,Tienda fisica
+466,2025-12-05,Remera,Indumentaria,1.0,7290.45,Cordoba,online
+467,2025-06-29,Pantalon,Indumentaria,6.0,13725.53,caba,online
+468,2025-09-23,Medias,Accesorios,4.0,3207.13,Santa Fe,Online
+469,2025-12-26,Gorra,Accesorios,4.0,5937.7,CORDOBA,Online
+470,2025-03-19,Buzo,Indumentaria,2.0,19405.02,Mendoza,Tienda Fisica
+471,2025-03-15,Remera,Indumentaria,3.0,8789.62,Mendoza,Tienda Fisica
+472,2025-06-03,Campera,Indumentaria,9.0,36167.96,Mendoza,Tienda Fisica
+473,2025-04-28,Buzo,Indumentaria,7.0,20955.65,Cordoba,Tienda fisica
+474,2025-08-06,Zapatillas,Calzado,4.0,48345.98,CABA,Tienda Fisica
+475,2025-07-09,Remera,Indumentaria,1.0,9173.28,caba,Tienda Fisica
+476,2025-09-15,Short,Indumentaria,1.0,9556.82,Cordoba,Online
+477,2025-06-26,Pantalon,Indumentaria,3.0,14048.9,Mendoza,Online
+478,2025-05-26,Buzo,Indumentaria,6.0,20307.79,Santa Fe,Tienda Fisica
+479,2025-05-04,Medias,Accesorios,2.0,3289.71,caba,Tienda fisica
+480,2025-01-04,Remera,Indumentaria,2.0,8481.65,Cordoba,online
+481,2025-03-24,Campera,Indumentaria,2.0,31870.71,Santa Fe,Tienda Fisica
+482,2025-08-19,Gorra,Accesorios,3.0,6128.38,Cordoba,Tienda Fisica
+483,2025-09-17,Medias,Accesorios,,,,Tienda fisica
+484,2025-05-04,Short,Indumentaria,5.0,8877.02,Cordoba,online
+485,2025-10-18,Zapatillas,Calzado,3.0,41776.58,CABA,Online
+486,2025-05-22,Buzo,Indumentaria,1.0,20207.65,CABA,Online
+487,2025-05-19,Short,Indumentaria,2.0,8334.24,Santa Fe,online
+488,2025-03-23,Short,Indumentaria,4.0,9308.49,CORDOBA,Tienda fisica
+489,2025-07-11,Buzo,Indumentaria,4.0,19201.99,Mendoza,Tienda fisica
+490,2025-03-26,Buzo,Indumentaria,3.0,21801.14,Mendoza,Tienda Fisica
+491,2025-06-09,Campera,Indumentaria,3.0,29999.34,CABA,Online
+492,2025-06-24,Gorra,Accesorios,2.0,6021.94,Santa Fe,online
+493,2025-12-13,Medias,Accesorios,3.0,2800.37,CORDOBA,online
+494,2025-04-09,Short,Indumentaria,1.0,9784.45,Cordoba,online
+495,2025-01-20,Campera,Indumentaria,3.0,32150.35,Santa Fe,Tienda fisica
+496,2025-10-26,Remera,Indumentaria,1.0,7422.0,Mendoza,Tienda Fisica
+497,2025-04-17,Pantalon,Indumentaria,,,,Tienda Fisica
+498,2025-03-11,Campera,Indumentaria,3.0,32322.59,CABA,Tienda fisica
+499,2025-02-11,Medias,Accesorios,1.0,2885.01,caba,Tienda Fisica
+500,2025-08-16,Zapatillas,Calzado,1.0,43964.21,Mendoza,Tienda Fisica
+501,2025-09-14,Zapatillas,Calzado,1.0,41865.58,caba,online
+502,2025-07-26,Zapatillas,Calzado,4.0,41293.9,CABA,Tienda Fisica
+503,2025-01-27,Zapatillas,Calzado,4.0,44647.96,CABA,Tienda fisica
+504,2025-04-25,Campera,Indumentaria,2.0,36403.67,CABA,Online
+505,2025-11-25,Gorra,Accesorios,1.0,5817.97,Santa Fe,Online
+506,2025-04-09,Gorra,Accesorios,6.0,6864.02,CABA,online
+507,2025-08-16,Medias,Accesorios,1.0,3377.17,CABA,Tienda Fisica
+508,2025-11-02,Pantalon,Indumentaria,6.0,13711.41,Mendoza,online
+509,2025-05-08,Buzo,Indumentaria,3.0,18154.78,Cordoba,online
+510,2025-10-22,Medias,Accesorios,5.0,2798.03,Mendoza,Tienda fisica
+511,2025-01-20,Gorra,Accesorios,1.0,5586.55,CABA,online
+512,2025-06-14,Gorra,Accesorios,4.0,6469.81,Santa Fe,Online
+513,2025-11-17,Short,Indumentaria,3.0,10319.66,Cordoba,online
+514,2025-10-09,Short,Indumentaria,3.0,8216.28,CABA,Online
+515,2025-10-26,Buzo,Indumentaria,4.0,19139.68,Mendoza,online
+516,2025-08-24,Zapatillas,Calzado,1.0,43660.84,Santa Fe,online
+517,2025-10-16,Short,Indumentaria,3.0,8193.76,caba,Tienda fisica
+518,2025-09-03,Remera,Indumentaria,1.0,8171.74,Mendoza,Tienda fisica
+519,2025-02-20,Buzo,Indumentaria,5.0,18162.63,CORDOBA,Online
+520,2025-08-21,Gorra,Accesorios,6.0,6301.61,CABA,Online
+521,2025-01-22,Short,Indumentaria,7.0,9050.73,CORDOBA,online
+522,2025-12-04,Campera,Indumentaria,1.0,29937.1,caba,online
+523,2025-02-03,Gorra,Accesorios,1.0,6354.62,Cordoba,online
+524,2025-09-06,Buzo,Indumentaria,2.0,18126.75,Mendoza,Tienda Fisica
+525,2025-04-04,Short,Indumentaria,4.0,8553.66,CABA,online
+526,2025-04-15,Short,Indumentaria,2.0,8447.53,Santa Fe,Tienda Fisica
+527,2025-06-07,Short,Indumentaria,3.0,8876.68,Cordoba,Tienda fisica
+528,2025-03-29,Campera,Indumentaria,3.0,34359.86,Cordoba,Online
+529,2025-05-05,Short,Indumentaria,2.0,10206.35,Mendoza,Tienda fisica
+530,2025-08-31,Medias,Accesorios,1.0,3136.63,CORDOBA,Tienda fisica
+531,2025-09-22,Remera,Indumentaria,2.0,8390.77,Cordoba,Online
+532,2025-11-17,Pantalon,Indumentaria,4.0,16632.38,Santa Fe,Tienda Fisica
+533,2025-12-06,Gorra,Accesorios,1.0,6692.68,caba,online
+534,2025-09-21,Gorra,Accesorios,1.0,5533.05,CORDOBA,online
+535,2025-09-29,Medias,Accesorios,2.0,3350.27,caba,online
+536,2025-07-24,Gorra,Accesorios,1.0,5641.21,CORDOBA,online
+537,2025-05-22,Remera,Indumentaria,1.0,7849.17,Cordoba,Tienda Fisica
+538,2025-08-23,Remera,Indumentaria,1.0,7837.95,caba,Online
+539,2025-08-20,Short,Indumentaria,3.0,8284.89,CABA,Online
+540,2025-02-11,Short,Indumentaria,7.0,8624.16,caba,Online
+541,2025-12-25,Gorra,Accesorios,1.0,6463.59,Santa Fe,Online
+542,2025-02-11,Pantalon,Indumentaria,4.0,15050.81,Santa Fe,Tienda Fisica
+543,2025-09-20,Medias,Accesorios,1.0,3422.11,CORDOBA,Tienda Fisica
+544,2025-04-12,Campera,Indumentaria,4.0,35724.62,caba,Tienda fisica
+545,2025-05-27,Short,Indumentaria,1.0,8870.51,caba,Online
+546,2025-08-11,Gorra,Accesorios,2.0,6134.18,Cordoba,Tienda fisica
+547,2025-07-03,Pantalon,Indumentaria,3.0,16065.87,Santa Fe,online
+548,2025-04-12,Buzo,Indumentaria,3.0,20004.26,CABA,Tienda Fisica
+549,2025-11-29,Gorra,Accesorios,1.0,6504.6,Mendoza,Online
+550,2025-03-04,Zapatillas,Calzado,6.0,50973.17,Mendoza,Online
+551,2025-02-28,Medias,Accesorios,4.0,3249.83,Mendoza,Online
+552,2025-05-07,Zapatillas,Calzado,4.0,42364.69,CORDOBA,Online
+553,2025-06-13,Medias,Accesorios,1.0,3184.37,CORDOBA,online
+554,2025-08-09,Pantalon,Indumentaria,4.0,14021.99,Cordoba,online
+555,2025-03-03,Zapatillas,Calzado,3.0,41618.72,CORDOBA,Tienda Fisica
+556,2025-05-06,Remera,Indumentaria,1.0,8033.13,CORDOBA,Online
+557,2025-07-11,Campera,Indumentaria,3.0,33527.14,Cordoba,Online
+558,2025-10-16,Pantalon,Indumentaria,1.0,15637.09,Cordoba,Tienda fisica
+559,2025-10-30,Pantalon,Indumentaria,1.0,17137.16,Mendoza,Online
+560,2025-11-12,Buzo,Indumentaria,3.0,22787.24,CORDOBA,online
+561,2025-07-26,Medias,Accesorios,5.0,3167.55,Santa Fe,Online
+562,2025-08-23,Gorra,Accesorios,3.0,6801.65,CORDOBA,Online
+563,2025-10-28,Buzo,Indumentaria,4.0,18741.72,CORDOBA,Tienda Fisica
+564,2025-11-11,Medias,Accesorios,1.0,3173.19,Cordoba,Tienda Fisica
+565,2025-02-02,Short,Indumentaria,1.0,9131.18,CABA,Tienda fisica
+566,2025-05-10,Medias,Accesorios,4.0,3192.59,CORDOBA,Online
+567,2025-09-02,Buzo,Indumentaria,3.0,21053.1,CABA,online
+568,2025-03-01,Medias,Accesorios,1.0,2839.83,Mendoza,Online
+569,2025-03-03,Medias,Accesorios,4.0,3201.06,CORDOBA,Tienda Fisica
+570,2025-07-12,Buzo,Indumentaria,3.0,20529.79,CABA,Tienda Fisica
+571,2025-12-11,Medias,Accesorios,5.0,3274.59,CABA,Tienda fisica
+572,2025-04-18,Gorra,Accesorios,2.0,5918.5,Mendoza,online
+573,2025-04-25,Zapatillas,Calzado,2.0,48465.82,Cordoba,Online
+574,2025-07-26,Medias,Accesorios,4.0,3346.77,CORDOBA,online
+575,2025-10-22,Zapatillas,Calzado,1.0,48705.13,Santa Fe,online
+576,2025-07-05,Buzo,Indumentaria,,,,Tienda fisica
+577,2025-04-21,Zapatillas,Calzado,3.0,41461.97,CORDOBA,Tienda fisica
+578,2025-11-06,Medias,Accesorios,1.0,3396.06,Mendoza,Tienda Fisica
+579,2025-03-31,Buzo,Indumentaria,5.0,19729.67,Cordoba,Tienda Fisica
+580,2025-01-13,Pantalon,Indumentaria,,,,online
+581,2025-10-21,Zapatillas,Calzado,5.0,47177.56,caba,Tienda Fisica
+582,2025-11-30,Pantalon,Indumentaria,3.0,13717.84,caba,Tienda Fisica
+583,2025-09-16,Buzo,Indumentaria,3.0,21971.05,Mendoza,online
+584,2025-11-01,Campera,Indumentaria,4.0,31643.08,CORDOBA,Online
+585,2025-05-01,Medias,Accesorios,1.0,2725.21,Mendoza,Online
+586,2025-09-02,Campera,Indumentaria,3.0,30735.15,Cordoba,Tienda fisica
+587,2025-12-17,Zapatillas,Calzado,2.0,49058.83,Santa Fe,Online
+588,2025-01-09,Short,Indumentaria,2.0,9844.94,CABA,online
+589,2025-08-21,Buzo,Indumentaria,4.0,21002.97,Santa Fe,Tienda Fisica
+590,2025-02-03,Medias,Accesorios,5.0,3123.77,Santa Fe,Online
+591,2025-03-10,Short,Indumentaria,1.0,9144.21,caba,Tienda fisica
+592,2025-09-07,Campera,Indumentaria,3.0,34108.3,Cordoba,online
+593,2025-09-14,Buzo,Indumentaria,5.0,19130.14,caba,Tienda fisica
+594,2025-11-10,Medias,Accesorios,3.0,2924.55,Santa Fe,Tienda Fisica
+595,2025-10-04,Remera,Indumentaria,3.0,8287.11,CABA,online
+596,2025-01-25,Pantalon,Indumentaria,1.0,16154.38,Cordoba,Tienda fisica
+597,2025-08-26,Gorra,Accesorios,5.0,5929.58,CORDOBA,Tienda fisica
+598,2025-08-20,Buzo,Indumentaria,6.0,21902.63,Cordoba,Tienda fisica
+599,2025-11-14,Buzo,Indumentaria,2.0,20402.53,CORDOBA,Tienda Fisica
+600,2025-11-17,Campera,Indumentaria,5.0,33888.77,Santa Fe,Online
+601,2025-01-27,Pantalon,Indumentaria,2.0,16792.4,Cordoba,Tienda Fisica
+602,2025-09-02,Short,Indumentaria,4.0,8407.35,CORDOBA,Tienda Fisica
+603,2025-01-24,Remera,Indumentaria,6.0,7418.53,CABA,Tienda Fisica
+604,2025-03-24,Buzo,Indumentaria,3.0,22703.4,Cordoba,Tienda Fisica
+605,2025-10-25,Pantalon,Indumentaria,5.0,16931.59,CORDOBA,online
+606,2025-09-05,Gorra,Accesorios,3.0,6597.57,Cordoba,Tienda fisica
+607,2025-02-04,Medias,Accesorios,4.0,3092.5,Santa Fe,Tienda Fisica
+608,2025-03-28,Short,Indumentaria,1.0,8480.1,CORDOBA,Online
+609,2025-05-06,Campera,Indumentaria,1.0,29379.58,caba,Tienda fisica
+610,2025-06-12,Buzo,Indumentaria,6.0,22919.89,CORDOBA,Tienda fisica
